@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MathVision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">Math<span class="logo-accent">Vision</span></div>
+    <span class="eyebrow">local · no api key</span>
+  </header>
+
+  <main class="chat-container" id="chat-container">
+    <div class="empty-state" id="empty-state">
+      <div class="glyph">∑</div>
+      <p>Ask a math question, or upload a photo of a problem — equations,
+      derivatives, integrals, factoring, percentages, and more, solved exactly.</p>
+    </div>
+  </main>
+
+  <div class="input-bar">
+    <div class="input-inner">
+      <button class="icon-btn" id="image-btn" title="Upload a photo of a problem" aria-label="Upload image">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="17 8 12 3 7 8"></polyline>
+          <line x1="12" y1="3" x2="12" y2="15"></line>
+        </svg>
+      </button>
+      <input type="file" id="image-input" accept="image/*" />
+      <textarea id="question-input" rows="1" placeholder="Ask a math question... (e.g. solve x^2 - 5x + 6 = 0)"></textarea>
+      <button class="icon-btn send-btn" id="send-btn" title="Ask" aria-label="Send question">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

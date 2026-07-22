@@ -1,0 +1,59 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------- Virtual environments ----------
+venv/
+env/
+.venv/
+ENV/
+
+# ---------- Fine-tuned models & checkpoints (large binary files — do NOT commit) ----------
+fine_tuning/test-finetuned/
+fine_tuning/full-finetuned/
+fine_tuning/merged-model/
+fine_tuning/merged-model-full/
+fine_tuning/mathvision-finetuned-full/
+fine_tuning/*checkpoint*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# ---------- Logs / local data ----------
+*.log
+interactions.jsonl
+interactions.db
+*.sqlite3
+
+# ---------- Flask ----------
+instance/
+.flask_session/
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+*.key
+
+# ---------- OS clutter ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Editor / IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- Uploaded/generated files at runtime ----------
+uploads/
+outputs/
+*.tmp
